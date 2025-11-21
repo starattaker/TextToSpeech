@@ -10,6 +10,8 @@ import warnings
 import random
 from thefuzz import fuzz
 
+import utils.transport
+import utils.session
 # --- CONFIGURATION & DATA ---
 STT_MODEL_SIZE = "base"
 VOICE = "en-US-AriaNeural"
